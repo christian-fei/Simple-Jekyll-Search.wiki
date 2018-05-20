@@ -117,6 +117,9 @@ Enable fuzzy search to allow less restrictive matching.
 
 Pass in a list of terms you want to exclude (terms will be matched against a regex, so urls, words are allowed).
 
+### success (Function) [optional]
+
+A function called once the data has been loaded.
 
 ---
 
