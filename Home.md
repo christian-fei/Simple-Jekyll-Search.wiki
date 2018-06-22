@@ -1,8 +1,9 @@
 Welcome to the Simple-Jekyll-Search wiki!
 
-Here is a list of the available options, usage questions, troubleshootings, guides.
+Here is a list of the available options, usage questions, troubleshooting, guides.
 
 ## Options
+
 ### searchInput (Element) [required]
 
 The input element on which the plugin should listen for keyboard event and trigger the searching and rendering for articles.
@@ -10,7 +11,7 @@ The input element on which the plugin should listen for keyboard event and trigg
 
 ### resultsContainer (Element) [required]
 
-The container element in which the search results should be rendered in. Typically an `<ul>`.
+The container element in which the search results should be rendered in. Typically a `<ul>`.
 
 
 ### json (String|JSON) [required]
@@ -115,7 +116,7 @@ Enable fuzzy search to allow less restrictive matching.
 
 ### exclude (Array) [optional]
 
-Pass in a list of terms you want to exclude (terms will be matched against a regex, so urls, words are allowed).
+Pass in a list of terms you want to exclude (terms will be matched against a regex, so URLs, words are allowed).
 
 ### success (Function) [optional]
 
@@ -128,30 +129,29 @@ A function called once the data has been loaded.
 - There is a filter plugin in the _plugins folder which should remove most characters that cause invalid JSON. To use it, add the simple_search_filter.rb file to your _plugins folder, and use `remove_chars` as a filter.
 
 For example: in search.json, replace
+
+```json
+"content": "{{ page.content | strip_html | strip_newlines }}"
 ```
-"content"  : "{{ page.content | strip_html | strip_newlines }}"
-```
+
 with
+
+```json
+"content": "{{ page.content | strip_html | strip_newlines | remove_chars | escape }}"
 ```
-"content"  : "{{ page.content | strip_html | strip_newlines | remove_chars | escape }}"
+
+If this doesn't work when using Github pages you can try `jsonify` to make sure the content is json compatible:
+
+```
+"content": {{ page.content | jsonify }}
 ```
 
-If this doesn't work when using Github pages you can try ```jsonify``` to make sure the content is json compatible:
-```
-"content"   : {{ page.content | jsonify }}
-```
-**Note: you don't need to use quotes ' " ' in this since ```jsonify``` automatically inserts them.**
-
-
-
-
-
-
+**Note: you don't need to use quotes `"` in this since `jsonify` automatically inserts them.**
 
 
 ## Enabling full-text search
 
-Replace 'search.json' with the following code:
+Replace `search.json` with the following code:
 
 ```
 ---
