@@ -78,7 +78,7 @@ SimpleJekyllSearch({
 })
 ```
 
-See the [tests](tests/Templater.test.js) for an in-depth code example
+See the [tests](https://github.com/christian-fei/Simple-Jekyll-Search/blob/master/tests/Templater.test.js) for an in-depth code example
 
 ### sortMiddleware (Function) [optional]
 
