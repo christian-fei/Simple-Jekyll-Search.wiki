@@ -29,8 +29,12 @@ E.g.
 
 The template
 
-```html
-<li><a href="{url}">{title}</a></li>
+```var sjs = SimpleJekyllSearch({
+  searchInput: document.getElementById('search-input'),
+  resultsContainer: document.getElementById('results-container'),
+  json: '/search.json'
+})
+
 ```
 
 will render to the following
