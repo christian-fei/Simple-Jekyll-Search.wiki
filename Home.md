@@ -160,7 +160,7 @@ Replace `search.json` with the following code:
 
 ```
 ---
-layout: null
+layout: none
 ---
 [
   {% for post in site.posts %}
