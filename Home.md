@@ -36,7 +36,6 @@ var sjs = SimpleJekyllSearch({
   json: '/search.json',
   searchResultTemplate: '<li><a href="{{ site.url }}{url}">{title}</a></li>'
 })
-
 ```
 
 will render to the following
