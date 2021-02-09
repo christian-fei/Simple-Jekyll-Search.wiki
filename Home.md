@@ -29,7 +29,8 @@ E.g.
 
 The template
 
-```var sjs = SimpleJekyllSearch({
+```js
+var sjs = SimpleJekyllSearch({
   searchInput: document.getElementById('search-input'),
   resultsContainer: document.getElementById('results-container'),
   json: '/search.json',
