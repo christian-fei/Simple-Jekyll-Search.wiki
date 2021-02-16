@@ -162,7 +162,7 @@ If this doesn't work when using Github pages you can try `jsonify` to make sure 
 
 Replace `search.json` with the following code:
 
-```
+```raw
 ---
 layout: none
 ---
