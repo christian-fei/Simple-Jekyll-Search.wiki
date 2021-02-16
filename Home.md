@@ -1,6 +1,6 @@
 Welcome to the Simple-Jekyll-Search wiki!
 
-Here is a list of the available options, usage questions, troubleshooting, guides.
+Here is a list of the available options, usage questions, troubleshooting & guides.
 
 ## Options
 
